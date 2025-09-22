@@ -1,0 +1,11 @@
+{
+    "name": "To do list",
+    "description":"Get the task saved in the tool bar",
+    "version": "0.0.1",
+    "manifest_version": 3,
+    "action":{
+        "default_popup":"index.html",
+        "default_icon": "Images/filled-checkbox.svg"
+    },
+    "permission": ["activeTab"]
+}
