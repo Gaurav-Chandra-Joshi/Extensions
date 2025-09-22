@@ -1,0 +1,14 @@
+{
+    "name": "Pomodoro Session Counter",
+    "description":"Be productive, doing deep work",
+    "version": "0.0.1",
+    "manifest_version": 3,
+    "action":{
+        "default_popup":"index.html",
+        "default_icon": "logo.png"
+    },
+    "icons":{
+        "128": "abc.png"
+    },
+    "permission": ["activeTab"]
+}
